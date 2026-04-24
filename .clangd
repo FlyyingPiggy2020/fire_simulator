@@ -1,0 +1,16 @@
+CompileFlags:
+  Compiler: /usr/bin/clang
+  Remove:
+    - -mlongcalls
+    - -fno-shrink-wrap
+    - -fstrict-volatile-bitfields
+    - -fno-tree-switch-conversion
+    - -fzero-init-padding-bits=all
+    - -fno-malloc-dce
+    - -specs=*
+    - --target=*
+  Add:
+    - --target=x86_64-unknown-linux-gnu
+    - -D__XTENSA__
+    - -I/home/lxf/.espressif/tools/xtensa-esp-elf/esp-15.2.0_20251204/xtensa-esp-elf/picolibc/include
+    - -I/home/lxf/.espressif/tools/xtensa-esp-elf/esp-15.2.0_20251204/xtensa-esp-elf/picolibc/xtensa-esp-elf/sys-include

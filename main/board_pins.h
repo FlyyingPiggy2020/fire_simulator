@@ -1,0 +1,18 @@
+#pragma once
+
+#include "driver/gpio.h"
+
+#define PIN_NUM_LCD_CS  GPIO_NUM_1
+#define PIN_NUM_LCD_DC  GPIO_NUM_2
+#define PIN_NUM_LCD_WR  GPIO_NUM_42
+#define PIN_NUM_LCD_RD  GPIO_NUM_41
+#define PIN_NUM_LCD_D0  GPIO_NUM_40
+#define PIN_NUM_LCD_D1  GPIO_NUM_39
+#define PIN_NUM_LCD_D2  GPIO_NUM_38
+#define PIN_NUM_LCD_D3  GPIO_NUM_12
+#define PIN_NUM_LCD_D4  GPIO_NUM_11
+#define PIN_NUM_LCD_D5  GPIO_NUM_10
+#define PIN_NUM_LCD_D6  GPIO_NUM_9
+#define PIN_NUM_LCD_D7  GPIO_NUM_46
+#define PIN_NUM_I2C_SDA GPIO_NUM_48
+#define PIN_NUM_I2C_SCL GPIO_NUM_45
